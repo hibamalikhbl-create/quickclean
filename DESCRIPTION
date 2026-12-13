@@ -1,0 +1,17 @@
+Package: quickclean
+Title: Data Cleaning and Quick Summary Helper
+Version: 0.1.0
+Authors@R: person("Hiba", "Malik", email = "hibamalikhbl@gmail.com", role = c("aut", "cre", "cph"))
+Description: A lightweight set of helper functions for cleaning messy data frames
+    and getting a quick overview of their contents. Provides functions to
+    standardise column names to snake_case, remove completely empty rows and
+    columns, impute missing values in numeric, character and factor columns,
+    and produce a per-column summary table. Written in base R with only
+    'stats' as a dependency.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: stats
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Video: https://youtu.be/REPLACE_WITH_YOUR_VIDEO_ID
